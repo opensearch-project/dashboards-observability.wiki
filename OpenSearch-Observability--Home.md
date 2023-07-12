@@ -2,7 +2,6 @@ Welcome to the OpenSearch Observability wiki!
 
 This page will collect and group all the relevant ideas, proposals, features, functionality and discussions related to the Observability plugin in OpenSearch
 
-# Topics
 
 ## Observability Schema
 The Observability schema is following the [OpenTelemetry Protocol convention](https://github.com/open-telemetry).
