@@ -62,9 +62,3 @@ In JSON Schema, there is no built-in way to represent relationships directly bet
 
 We can observe that the traceId field is defined by referencing to the [Span](https://github.com/opensearch-project/opensearch-catalog/blob/main/schema/observability/traces/tracegroups.schema) schema and explicitly to the #/properties/spanId field reference location.
 
----
-
-## Observability OpenTelemetry Demo
-...
----
-
