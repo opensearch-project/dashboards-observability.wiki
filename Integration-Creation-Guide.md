@@ -1,5 +1,3 @@
-# Integration Creation Guide
-
 ## What makes an integration?
 
 An integration has four parts:
