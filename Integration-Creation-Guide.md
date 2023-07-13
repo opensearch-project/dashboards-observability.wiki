@@ -40,7 +40,7 @@ Docker is ideal here, if possible. Strictly speaking, you only need this for tes
 
 ### Convert or remake assets from the original system using SS4O
 
-In the future this can be automated. For now, I think the main idea is to go through the panels in the existing dashboard(s) and update their queries for the new schema. If a field is needed in the panel that isn’t present anywhere in the schema, either remove it or ask [Lior Perry](https://quip-amazon.com/VfL9EADTLW1) about adding it to the schema.
+In the future this can be automated. For now, I think the main idea is to go through the panels in the existing dashboard(s) and update their queries for the new schema. If a field is needed in the panel that isn’t present anywhere in the schema, either remove it or ask @YANG-DB about adding it to the schema.
 
 New visualizations should be put in the Visualization Catalog in opensearch-catalog.
 
