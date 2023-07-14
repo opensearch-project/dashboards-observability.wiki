@@ -53,3 +53,9 @@ In the future this can be automated, but generally, model it on some of the exis
 Try using the integration in OpenSearch Dashboards with the Integrations Plugin. Make sure all the visualizations work, the logo and screenshots render correctly, no weird display bugs, and similar things. This is also a good opportunity to test the integrations plugin for bugs.
 
 A simple sanity check is to use the UI’s “try it” button. There should be no visible errors when the button is pressed and the integration’s dashboard is opened.
+
+## Integration Content
+This next page describes our planned integration content 
+ - [Integrations](https://github.com/opensearch-project/dashboards-observability/issues/668)
+
+If you would like to have your integration added here - please create an issue and lets start working together !
