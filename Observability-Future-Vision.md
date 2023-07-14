@@ -34,3 +34,6 @@ The next ensemble of issues is reflecting our efforts to achieve the data correl
   - [PPL](https://github.com/opensearch-project/sql/issues?q=is%3Aopen+is%3Aissue+label%3Acorrelation)
   - [Core](https://github.com/opensearch-project/OpenSearch/issues/7082)
   - [Dashboards](https://github.com/opensearch-project/OpenSearch-Dashboards/issues/4553)
+
+Our vision for data correlations in Observability can be visualized in the following diagrams:
+<img width="861" alt="correlation diagram" src="https://github.com/opensearch-project/dashboards-observability/assets/48943349/225e78e1-0942-46b0-8f67-97f9412a1c4c">
