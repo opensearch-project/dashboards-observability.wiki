@@ -55,6 +55,10 @@ Try using the integration in OpenSearch Dashboards with the Integrations Plugin.
 A simple sanity check is to use the UI’s “try it” button. There should be no visible errors when the button is pressed and the integration’s dashboard is opened.
 
 ## Integration Content
+
+https://github.com/opensearch-project/dashboards-observability/assets/48943349/8c918fce-35b8-4824-ae2d-6881aad7b9a2
+
+---
 This next page describes our planned integration content 
  - [Integrations](https://github.com/opensearch-project/dashboards-observability/issues/668)
 
